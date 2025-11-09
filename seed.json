@@ -1,0 +1,92 @@
+[
+  {
+    "objectID": "api_keys",
+    "title": "Managing API Keys",
+    "category": "Security",
+    "platform": "Backend",
+    "tags": ["keys", "tokens", "credentials"],
+    "content": "Create, rotate, and revoke API keys for authentication. Includes scoped tokens and key expiration.",
+    "popularity": 95
+  },
+  {
+    "objectID": "auth_js",
+    "title": "JavaScript Authentication Guide",
+    "category": "Authentication",
+    "platform": "Frontend",
+    "tags": ["oauth2", "oidc", "tokens"],
+    "content": "OAuth 2.0 and token-based authentication for web apps. Covers PKCE, SPA flows, and secure storage.",
+    "popularity": 90
+  },
+  {
+    "objectID": "rate_limits",
+    "title": "Handling Rate Limits",
+    "category": "Platform",
+    "platform": "Backend",
+    "tags": ["throttling", "retry", "backoff"],
+    "content": "Backoff strategies and retry mechanisms with jitter. Learn headers, quotas, and exponential backoff.",
+    "popularity": 80
+  },
+  {
+    "objectID": "access_tokens",
+    "title": "Access Tokens vs API Keys",
+    "category": "Security",
+    "platform": "Cross-platform",
+    "tags": ["api key", "access token", "scopes"],
+    "content": "When to use access tokens vs API keys, including scopes, rotation policies, and session lifetimes.",
+    "popularity": 85
+  },
+  {
+    "objectID": "errors_auth",
+    "title": "Common Auth Errors",
+    "category": "Authentication",
+    "platform": "Frontend",
+    "tags": ["auth", "login", "troubleshooting"],
+    "content": "Fix invalid_grant, clock skew, and redirect URI mismatch. Includes copy-paste diagnostics.",
+    "popularity": 70
+  },
+  {
+    "objectID": "webhooks",
+    "title": "Securing Webhooks",
+    "category": "Security",
+    "platform": "Backend",
+    "tags": ["signatures", "retries", "idempotency"],
+    "content": "Validate signatures, replay-protect with timestamps, idempotent handlers, and safe retries.",
+    "popularity": 88
+  },
+  {
+    "objectID": "js_modules",
+    "title": "Modern JavaScript Modules",
+    "category": "Frontend",
+    "platform": "Frontend",
+    "tags": ["esm", "bundling", "vite"],
+    "content": "ESM imports, tree-shaking, and Vite config. Solve typos like 'javscrpt' and 'javasript' in queries.",
+    "popularity": 78
+  },
+  {
+    "objectID": "passwordless",
+    "title": "Passwordless with WebAuthn",
+    "category": "Authentication",
+    "platform": "Cross-platform",
+    "tags": ["webauthn", "passkeys", "fido2"],
+    "content": "Implement passkeys with platform authenticators and cross-device enrollment.",
+    "popularity": 82
+  },
+  {
+    "objectID": "rbac",
+    "title": "RBAC and Permissions",
+    "category": "Security",
+    "platform": "Backend",
+    "tags": ["rbac", "roles", "scopes"],
+    "content": "Design role-based access control, map scopes to endpoints, and avoid privilege escalation.",
+    "popularity": 76
+  },
+  {
+    "objectID": "observability",
+    "title": "Observability 101",
+    "category": "Platform",
+    "platform": "Backend",
+    "tags": ["logs", "metrics", "traces"],
+    "content": "Structured logs, RED/USE metrics, tracing with baggage. Practical dashboards and SLOs.",
+    "popularity": 83
+  }
+]
